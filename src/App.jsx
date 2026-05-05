@@ -222,7 +222,7 @@ export default function App() {
       href="tel:+919954096500"
       className="font-medium hover:underline"
     >
-      📞 +91 99540 965400
+      📞 +91 99540 96500
     </a>
   </p>
 
