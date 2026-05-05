@@ -219,7 +219,7 @@ export default function App() {
 
   <p className="mt-6 text-lg">
     <a
-      href="tel:+919954096540"
+      href="tel:+919954096500"
       className="font-medium hover:underline"
     >
       📞 +91 99540 965400
@@ -228,7 +228,7 @@ export default function App() {
 
   <p className="mt-3 text-lg">
     <a
-      href="https://wa.me/919954096540"
+      href="https://wa.me/919954096500"
       target="_blank"
       rel="noopener noreferrer"
       className="font-medium text-green-600 hover:underline"
@@ -250,7 +250,7 @@ export default function App() {
   </div>
 
   <a
-    href="https://wa.me/919954096540"
+    href="https://wa.me/919954096500"
     target="_blank"
     rel="noopener noreferrer"
     className="bg-green-500 text-white px-5 py-4 rounded-full shadow-2xl flex items-center gap-3 hover:scale-105 transition"
